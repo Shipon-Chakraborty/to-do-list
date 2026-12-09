@@ -29,6 +29,9 @@
         h1, h2, h3, h4, h5, h6 {
             color: #212529;
         }
+         h1, h2, h3, h4, h5, h6 {
+            color: #212529;
+        }
 
         .navbar {
             background-color: #ffffff !important;
