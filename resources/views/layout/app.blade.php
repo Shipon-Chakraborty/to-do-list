@@ -14,26 +14,25 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap" rel="stylesheet">
 
-    <!-- Bootstrap 6 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
-          rel="stylesheet"
-          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
-          crossorigin="anonymous">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
 
     <!-- Custom CSS -->
-<!-- Custom CSS -->
     <style>
         body {
             font-family: 'Geist', sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
         }
 
-        h1 {
-            font-weight: 700;
+        h1, h2, h3, h4, h5, h6 {
+            color: #212529;
         }
 
-        /* Navbar styling */
         .navbar {
-            background-color: #f8f9fa !important;
+            background-color: #ffffff !important;
+            border-bottom: 1px solid #dee2e6;
         }
 
         .navbar .navbar-brand,
@@ -41,6 +40,22 @@
             color: #212529 !important;
         }
 
+        .card {
+            background-color: #ffffff;
+            color: #212529;
+            border: 1px solid #dee2e6;
+        }
+
+        .form-control {
+            background-color: #ffffff;
+            color: #212529;
+            border: 1px solid #ced4da;
+        }
+
+        .form-control:focus {
+            background-color: #ffffff;
+            color: #212529;
+        }
     </style>
 
 </head>
@@ -48,7 +63,7 @@
 <body>
 
     <!-- Navigation Bar -->
-    <nav class="navbar md:navbar-expand bg-light navbar-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
 
         <div class="container-fluid">
 
@@ -56,73 +71,39 @@
                 To Do App
             </a>
 
-            <button class="btn-icon navbar-toggler"
+            <button class="navbar-toggler"
                     type="button"
-                    data-bs-toggle="drawer"
-                    data-bs-target="#navbarDrawer"
-                    aria-controls="navbarDrawer"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
                     aria-label="Toggle navigation">
 
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                <span class="navbar-toggler-icon"></span>
 
             </button>
 
-            <dialog class="drawer drawer-end"
-                    id="navbarDrawer"
-                    aria-labelledby="navbarDrawerLabel">
+            <div class="collapse navbar-collapse" id="navbarMenu">
 
-                <div class="drawer-header">
+                <ul class="navbar-nav me-auto">
 
-                    <h5 class="drawer-title" id="navbarDrawerLabel">
-                        Menu
-                    </h5>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">
+                            Home
+                        </a>
+                    </li>
 
-                    <button type="button"
-                            class="btn-close"
-                            data-bs-dismiss="drawer"
-                            aria-label="Close">
-                    </button>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/tasks/create">
+                            Create Task
+                        </a>
+                    </li>
 
-                </div>
+                </ul>
 
-                <div class="drawer-body mb-2 md:mb-0">
+                <!-- Navigation Search Removed -->
 
-                    <ul class="nav navbar-nav me-auto">
-
-                        <li class="nav-item">
-                            <a class="nav-link active"
-                               aria-current="page"
-                               href="/">
-                                Home
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link"
-                               href="/tasks/create">
-                                Create Task
-                            </a>
-                        </li>
-
-                    </ul>
-
-                    <form class="hstack gap-2" role="search">
-
-                        <input class="form-control"
-                               type="search"
-                               placeholder="Search"
-                               aria-label="Search">
-
-                        <button class="btn-solid btn-icon theme-secondary"
-                                type="submit">
-                            Search
-                        </button>
-
-                    </form>
-
-                </div>
-
-            </dialog>
+            </div>
 
         </div>
 
@@ -135,12 +116,8 @@
 
     </div>
 
-    <!-- Bootstrap 6 JavaScript -->
-    <script type="module"
-            src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-            crossorigin="anonymous">
-    </script>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 
